@@ -322,6 +322,22 @@ p { color: var(--text-soft); }
   overflow: hidden;
   isolation: isolate;
 }
+.hero__tagline {
+  position: relative;
+  margin: 0;
+  padding: 1.1rem 1rem;
+  text-align: center;
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: clamp(1.25rem, 3vw, 1.75rem);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--white);
+  background: rgba(14, 15, 18, 0.55);
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+.hero__tagline span { color: var(--stripe); }
+
 /* Background drone video + dark overlay */
 .hero__media { position: absolute; inset: 0; z-index: -2; background: var(--asphalt-900); }
 .hero__video {
@@ -345,7 +361,7 @@ p { color: var(--text-soft); }
   grid-template-columns: 1.15fr 0.85fr;
   gap: 3rem;
   align-items: center;
-  padding: clamp(3.5rem, 8vw, 6.5rem) 0 clamp(4rem, 8vw, 6rem);
+  padding: clamp(3.5rem, 8vw, 6.5rem) 0 clamp(2.5rem, 4vw, 3.5rem);
 }
 .hero h1 { color: var(--white); margin-bottom: 1.4rem; }
 .hero h1 .hl { color: var(--stripe); }
