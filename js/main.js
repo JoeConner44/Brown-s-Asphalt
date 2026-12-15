@@ -225,6 +225,25 @@
     });
   })();
 
+  /* ---- Hero video: load after page load; skip on data saver / reduced motion ---- */
+  var heroVideo = document.querySelector(".hero__video");
+  if (heroVideo) {
+    var conn = navigator.connection || {};
+    var skipVideo =
+      (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) ||
+      conn.saveData === true ||
+      /(^|-)2g$/.test(conn.effectiveType || "");
+    if (!skipVideo) {
+      var startVideo = function () {
+        heroVideo.src = heroVideo.getAttribute("data-src");
+        var p = heroVideo.play();
+        if (p && p.catch) p.catch(function () {});
+      };
+      if (document.readyState === "complete") startVideo();
+      else window.addEventListener("load", startVideo);
+    }
+  }
+
   /* ---- Current year in footer ---- */
   var yr = document.querySelectorAll("[data-year]");
   yr.forEach(function (el) { el.textContent = new Date().getFullYear(); });
