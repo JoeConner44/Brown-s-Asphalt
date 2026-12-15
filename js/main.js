@@ -106,8 +106,8 @@
      Fill these in once (see README "Contact form"):
        FORMSPREE_URL  e.g. "https://formspree.io/f/xxxxxxxx"
        SHEET_URL      the Google Apps Script web-app URL (optional, but logs leads in the sheet) */
-  var FORMSPREE_URL = "";
-  var SHEET_URL = "";
+  var FORMSPREE_URL = "https://formspree.io/f/mdezzrpa";
+  var SHEET_URL = "https://script.google.com/macros/s/AKfycbyfLx3NAxvw0yD-ixMEH6I-_oYPyuGn9zndRaUc-hHeb6mIliG2ITn4T82aSMQWemr0/exec";
 
   var form = document.querySelector("[data-quote-form]");
   if (form) {
