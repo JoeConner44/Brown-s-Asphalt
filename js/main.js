@@ -102,7 +102,13 @@
     });
   });
 
-  /* ---- Contact form (front-end demo handling) ---- */
+  /* ---- Contact form: Formspree (email) + Google Sheet (lead log) ----
+     Fill these in once (see README "Contact form"):
+       FORMSPREE_URL  e.g. "https://formspree.io/f/xxxxxxxx"
+       SHEET_URL      the Google Apps Script web-app URL (optional, but logs leads in the sheet) */
+  var FORMSPREE_URL = "";
+  var SHEET_URL = "";
+
   var form = document.querySelector("[data-quote-form]");
   if (form) {
     form.addEventListener("submit", function (e) {
@@ -112,18 +118,51 @@
         return;
       }
       var success = form.querySelector(".form__success");
+      var error = form.querySelector(".form__error");
       var btn = form.querySelector('button[type="submit"]');
+      if (success) success.classList.remove("is-visible");
+      if (error) error.classList.remove("is-visible");
       if (btn) { btn.disabled = true; btn.textContent = "Sending…"; }
-      // Simulated submission — replace with real endpoint (Formspree, Netlify, etc.)
-      setTimeout(function () {
+
+      var data = new FormData(form);
+      data.append("page", window.location.pathname);
+
+      var fail = function () {
+        if (error) {
+          error.classList.add("is-visible");
+          error.scrollIntoView({ behavior: "smooth", block: "center" });
+        }
+        if (btn) { btn.disabled = false; btn.textContent = "Request My Free Estimate"; }
+      };
+
+      // Honeypot filled in = bot: pretend success, send nothing.
+      var done = function () {
         if (success) {
           success.classList.add("is-visible");
           success.setAttribute("role", "status");
+          success.scrollIntoView({ behavior: "smooth", block: "center" });
         }
         form.reset();
         if (btn) { btn.disabled = false; btn.textContent = "Request My Free Estimate"; }
-        if (success) success.scrollIntoView({ behavior: "smooth", block: "center" });
-      }, 900);
+      };
+      if (data.get("_gotcha")) { done(); return; }
+
+      if (!FORMSPREE_URL) { fail(); return; }
+
+      // Log to the Google Sheet (fire-and-forget; never blocks the email).
+      if (SHEET_URL) {
+        try {
+          fetch(SHEET_URL, { method: "POST", mode: "no-cors", body: new URLSearchParams(data) });
+        } catch (err) { /* ignore */ }
+      }
+
+      fetch(FORMSPREE_URL, {
+        method: "POST",
+        body: data,
+        headers: { Accept: "application/json" }
+      }).then(function (res) {
+        if (res.ok) done(); else fail();
+      }).catch(fail);
     });
   }
 

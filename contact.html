@@ -125,6 +125,7 @@
           <div class="reveal">
             <form class="form" data-quote-form novalidate>
               <div class="form__success">Thanks! Your request came through. We'll be in touch shortly with your free estimate.</div>
+              <div class="form__error" role="alert">Sorry, something went wrong and your request was not sent. Please call us at <a href="tel:+17067427853">(706) 742-7853</a> or email <a href="mailto:brownsasphalt@gmail.com">brownsasphalt@gmail.com</a>.</div>
               <h2 style="margin-bottom:1.2rem">Request a Free Estimate</h2>
               <div class="form__row">
                 <div class="field"><label for="name">Name <span class="req">*</span></label><input type="text" id="name" name="name" autocomplete="name" required /></div>
@@ -148,6 +149,7 @@
                 </select>
               </div>
               <div class="field"><label for="message">Tell us about your project</label><textarea id="message" name="message" placeholder="Approx. lot size, what you need, timeline…"></textarea></div>
+              <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true" />
               <button type="submit" class="btn btn--lg btn--block">Request My Free Estimate</button>
               <p class="form__note">By submitting, you agree to be contacted about your request. We never share your information.</p>
             </form>

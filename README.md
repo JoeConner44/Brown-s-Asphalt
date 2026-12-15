@@ -38,9 +38,11 @@ Athens and North Georgia.
 
 ## Contact form
 
-`contact.html` includes a front-end demo form. To make it live, point the form at a
-handler such as [Formspree](https://formspree.io), Netlify Forms, or your own endpoint
-(see the comment in `js/main.js`).
+`contact.html` posts to **Formspree** (emails each request) and also logs every request
+to a **Google Sheet** through a small Google Apps Script web app. Both URLs are set at the
+top of the contact-form section in `js/main.js` (`FORMSPREE_URL`, `SHEET_URL`). The Apps
+Script code is in `docs/google-sheet-script.gs`. Until `FORMSPREE_URL` is set, the form
+shows a "please call us" message instead of pretending to send.
 
 ## Deploying
 
