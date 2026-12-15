@@ -746,6 +746,16 @@ p { color: var(--text-soft); }
   overflow: hidden;
   isolation: isolate;
 }
+.page-hero::before {
+  content: "";
+  position: absolute; inset: 0; z-index: -1;
+  background: repeating-linear-gradient(-45deg, rgba(255,255,255,.05) 0 2px, transparent 2px 26px);
+}
+.page-hero::after {
+  content: "";
+  position: absolute; left: 0; right: 0; bottom: -1px; height: 5px;
+  background: repeating-linear-gradient(90deg, var(--white) 0 55px, transparent 55px 100px);
+}
 .page-hero h1 { color: var(--white); max-width: 18ch; }
 .page-hero p { color: var(--steel-200); font-size: 1.15rem; max-width: 60ch; margin-top: 1rem; }
 .breadcrumbs { display: flex; gap: 0.5rem; font-size: 0.85rem; color: var(--steel-300); margin-bottom: 1.4rem; flex-wrap: wrap; }
