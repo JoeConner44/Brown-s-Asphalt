@@ -802,6 +802,14 @@ p { color: var(--text-soft); }
 
 /* ---------- Prose (service pages) ---------- */
 .prose { max-width: 760px; }
+.prose__photo { margin: 1.8rem 0 0.5rem; }
+.prose__photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
 .prose h2 { margin: 2.5rem 0 1rem; }
 .prose h3 { margin: 2rem 0 0.75rem; }
 .prose p { margin-bottom: 1.1rem; }
