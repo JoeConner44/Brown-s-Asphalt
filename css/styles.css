@@ -803,6 +803,7 @@ p { color: var(--text-soft); }
 /* ---------- Prose (service pages) ---------- */
 .prose { max-width: 760px; }
 .prose__photo { margin: 1.8rem 0 0.5rem; }
+.prose__photo figcaption { margin-top: 0.6rem; font-size: 0.85rem; color: var(--text-soft); }
 .prose__photo img {
   display: block;
   width: 100%;
