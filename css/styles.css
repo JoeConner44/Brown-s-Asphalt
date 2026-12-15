@@ -522,6 +522,16 @@ p { color: var(--text-soft); }
 /* ---------- Feature split ---------- */
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 5vw, 4rem); align-items: center; }
 .split--rev .split__media { order: 2; }
+.split__photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 640px;
+  object-fit: cover;
+  object-position: center 70%;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
 .media-panel {
   position: relative;
   border-radius: var(--radius-lg);
