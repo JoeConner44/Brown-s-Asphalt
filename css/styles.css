@@ -678,8 +678,11 @@ p { color: var(--text-soft); }
 .faq__item summary::-webkit-details-marker { display: none; }
 
 /* ---------- Contact ---------- */
+.contact-section { padding-top: clamp(2rem, 4vw, 3rem); }
 .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
 .contact-info { display: grid; gap: 1.5rem; }
+.contact-title { font-size: clamp(2rem, 4.2vw, 3rem); margin-bottom: 0.8rem; }
+.contact-intro { margin-bottom: 1.4rem; }
 .contact-line { display: flex; gap: 1rem; align-items: flex-start; }
 .contact-line__icon {
   flex: none;
@@ -927,6 +930,7 @@ p { color: var(--text-soft); }
   .service-layout { grid-template-columns: 1fr; }
   .sidebar-card { position: static; }
   .contact-grid { grid-template-columns: 1fr; }
+  .contact-grid > :last-child { order: -1; } /* form first on tablets and phones */
   .footer-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
 }
 
