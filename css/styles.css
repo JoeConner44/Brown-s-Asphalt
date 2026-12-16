@@ -415,27 +415,6 @@ p { color: var(--text-soft); }
   line-height: 1;
 }
 
-/* ---------- Marquee / trust bar ---------- */
-.logos {
-  background: var(--asphalt-900);
-  color: var(--steel-300);
-  padding: 1.25rem 0;
-  border-bottom: 1px solid rgba(255,255,255,.08);
-}
-.logos__row {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 1rem 2.5rem;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  font-size: 0.82rem;
-}
-.logos__row span { display: inline-flex; align-items: center; gap: 0.5rem; }
-.logos__row svg { width: 18px; height: 18px; color: var(--stripe); }
-
 /* ---------- Stats ---------- */
 .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
 .stat { text-align: center; }
