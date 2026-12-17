@@ -47,7 +47,7 @@ shows a "please call us" message instead of pretending to send.
 ## Deploying
 
 This is a plain static site — host it anywhere (GitHub Pages, Netlify, Vercel, or any web
-host). For a custom domain on GitHub Pages, add a `CNAME` file with `www.bamstriping.com`.
+host). For a custom domain on GitHub Pages, add a `CNAME` file with `bamstriping.com`.
 
 > Replace the placeholder `images/og-cover.jpg` referenced in the meta tags with a real
 > branded social-share image (1200×630) for best link previews.
