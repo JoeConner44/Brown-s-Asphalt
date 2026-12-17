@@ -566,7 +566,7 @@ p { color: var(--text-soft); }
 .feature-item p { font-size: 0.94rem; }
 
 /* ---------- Process steps ---------- */
-.steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; counter-reset: step; }
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; counter-reset: step; }
 .step { position: relative; padding-top: 1rem; }
 .step__num {
   font-family: var(--font-head);
