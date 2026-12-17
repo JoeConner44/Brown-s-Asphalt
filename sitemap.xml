@@ -6,32 +6,32 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://bamstriping.com/services.html</loc>
+    <loc>https://bamstriping.com/services</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://bamstriping.com/parking-lot-striping.html</loc>
+    <loc>https://bamstriping.com/parking-lot-striping</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://bamstriping.com/sealcoating.html</loc>
+    <loc>https://bamstriping.com/sealcoating</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://bamstriping.com/asphalt-repair.html</loc>
+    <loc>https://bamstriping.com/asphalt-repair</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://bamstriping.com/about.html</loc>
+    <loc>https://bamstriping.com/about</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://bamstriping.com/contact.html</loc>
+    <loc>https://bamstriping.com/contact</loc>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
   </url>
