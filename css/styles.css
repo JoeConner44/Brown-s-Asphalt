@@ -860,6 +860,8 @@ p { color: var(--text-soft); }
 .site-footer .brand__name { color: var(--white); }
 .footer-about p { margin: 1.2rem 0; font-size: 0.95rem; color: var(--steel-300); max-width: 34ch; }
 .footer-about .footer-sponsor { margin-top: -0.4rem; font-weight: 600; color: var(--steel-200); }
+.sponsor-link { text-decoration: underline; text-underline-offset: 3px; }
+.sponsor-link:hover { color: var(--stripe); }
 .footer-social { display: flex; gap: 0.7rem; }
 .footer-social a {
   width: 40px; height: 40px;
