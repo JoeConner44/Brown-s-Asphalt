@@ -859,7 +859,13 @@ p { color: var(--text-soft); }
 .footer-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1.4fr; gap: 2.5rem; margin-bottom: 3rem; }
 .site-footer .brand__name { color: var(--white); }
 .footer-about p { margin: 1.2rem 0; font-size: 0.95rem; color: var(--steel-300); max-width: 34ch; }
-.footer-about .footer-sponsor { margin-top: -0.4rem; font-weight: 600; color: var(--steel-200); }
+.sponsor { display: flex; align-items: center; gap: 0.9rem; margin: 1.2rem 0; }
+.sponsor p { margin: 0; }
+.sponsor__logo { flex: none; line-height: 0; }
+.sponsor__logo img { width: auto; height: 56px; }
+.footer-about .sponsor--footer { margin: -0.2rem 0 1.2rem; max-width: 34ch; }
+.footer-about .sponsor--footer p { margin: 0; font-weight: 600; color: var(--steel-200); }
+.sponsor--footer .sponsor__logo img { height: 44px; }
 .sponsor-link { text-decoration: underline; text-underline-offset: 3px; }
 .sponsor-link:hover { color: var(--stripe); }
 .footer-social { display: flex; gap: 0.7rem; }
