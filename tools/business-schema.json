@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": ["LocalBusiness", "GeneralContractor"],
+  "@id": "https://bamstriping.com/#business",
+  "name": "Brown's Asphalt Maintenance, Inc.",
+  "alternateName": "BAM Striping",
+  "url": "https://bamstriping.com/",
+  "image": "https://bamstriping.com/images/og-cover.jpg",
+  "logo": "https://bamstriping.com/assets/logo.png",
+  "telephone": "+1-706-742-7853",
+  "email": "brownsasphalt@gmail.com",
+  "priceRange": "$$",
+  "foundingDate": "1986",
+  "founder": { "@type": "Person", "name": "Ken Brown" },
+  "slogan": "Crisp lines. Durable surfaces. Done right.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "423 Smithonia Road",
+    "addressLocality": "Winterville",
+    "addressRegion": "GA",
+    "postalCode": "30683",
+    "addressCountry": "US"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 33.9557, "longitude": -83.2618 },
+  "areaServed": [
+    { "@type": "City", "name": "Athens" },
+    { "@type": "AdministrativeArea", "name": "Athens-Clarke County" },
+    { "@type": "City", "name": "Winterville" },
+    { "@type": "City", "name": "Watkinsville" },
+    { "@type": "City", "name": "Bogart" },
+    { "@type": "City", "name": "Bishop" },
+    { "@type": "City", "name": "Commerce" },
+    { "@type": "City", "name": "Jefferson" },
+    { "@type": "City", "name": "Gainesville" },
+    { "@type": "City", "name": "Buford" },
+    { "@type": "City", "name": "Monroe" },
+    { "@type": "City", "name": "Madison" },
+    { "@type": "City", "name": "Elberton" },
+    { "@type": "City", "name": "Greensboro" }
+  ],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "07:00",
+      "closes": "17:00"
+    }
+  ],
+  "sameAs": ["https://www.facebook.com/BAMstriping/"],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 5.0,
+    "reviewCount": 5,
+    "bestRating": 5
+  },
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Pavement Services",
+    "itemListElement": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Parking Lot Striping" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Asphalt Sealcoating" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Asphalt Repair (Patching)" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Thermoplastic Pavement Markings" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Parking Lot Sign Installation" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Speed Bump Installation" } }
+    ]
+  }
+}
