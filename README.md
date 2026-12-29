@@ -12,10 +12,12 @@ Athens and North Georgia.
 | `services.html` | Services overview + thermoplastic & signage | Pavement services |
 | `parking-lot-striping.html` | Service landing page | Parking lot striping Athens GA |
 | `sealcoating.html` | Service landing page | Asphalt sealcoating North Georgia |
-| `asphalt-paving.html` | Service landing page | Asphalt paving & repair |
+| `asphalt-repair.html` | Service landing page | Asphalt repair |
+| `thermoplastic-markings.html` | Service landing page | Thermoplastic pavement markings |
 | `about.html` | Company story & values | About BAM / Ken Brown |
 | `contact.html` | Contact + quote form + map | Free estimate / contact |
 | `404.html` | Custom not-found page | — |
+| `about-us.html`, `asphalt-paving.html` | Redirect stubs for old URLs (forward to `/about` and `/asphalt-repair`) | — |
 
 ## SEO features
 
@@ -28,6 +30,20 @@ Athens and North Georgia.
 - Descriptive internal linking and breadcrumbs
 - Fast, lightweight (system-driven CSS/JS, no heavy frameworks), mobile-first responsive
 - Accessible: skip link, ARIA labels, focus states, reduced-motion support
+
+## Business details and structured data
+
+The business JSON-LD block (name, address, hours, service-area towns, Google rating) is the
+same on every page. It lives in one file, `tools/business-schema.json`. After editing that
+file, for example to update `aggregateRating` when new Google reviews come in, run:
+
+```bash
+python3 tools/sync_schema.py
+```
+
+That rewrites the block between the `business-schema` markers in every page and keeps each
+service page's `Service` markup in step with it. New pages need the marker comments (copy
+them from an existing page) before the script will pick them up.
 
 ## Design
 

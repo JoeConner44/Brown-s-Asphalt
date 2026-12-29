@@ -983,3 +983,25 @@ p { color: var(--text-soft); }
   * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* ---------- Keyword H1 + brand tagline ----------
+   Pages whose H1 names the service and place keep their original tagline
+   as a subheading directly under it. */
+.h1-tagline {
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: clamp(1.35rem, 2.6vw, 1.9rem);
+  line-height: 1.1;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--white);
+}
+.h1-tagline .hl { color: var(--stripe); }
+.hero h1 { font-size: clamp(2rem, 4.2vw, 3.2rem); margin-bottom: 1rem; }
+.hero .h1-tagline { margin-bottom: 1.2rem; }
+.page-hero h1 { max-width: 22ch; }
+.page-hero .h1-tagline { color: var(--stripe); font-size: clamp(1.25rem, 2.2vw, 1.6rem); max-width: none; margin-top: 0.9rem; }
+.prose a:not(.btn) { color: var(--text); font-weight: 600; text-decoration: underline; text-decoration-color: var(--stripe); text-underline-offset: 3px; }
+.prose a:not(.btn):hover { color: var(--stripe-dark); }
+.contact-after { margin-top: 1.25rem; font-size: 0.95rem; }
+.prose a[href^="tel:"] { white-space: nowrap; }
